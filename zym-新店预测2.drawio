@@ -1,9 +1,482 @@
 <mxfile host="app.diagrams.net">
-  <diagram name="第 1 页" id="8696NHdZuHfhCDXexw3B">
-    <mxGraphModel>
+  <diagram name="画布1" id="8696NHdZuHfhCDXexw3B">
+    <mxGraphModel dx="2438" dy="1281" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-1">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="1830" width="1800" x="450" y="170" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-2">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#ffffff;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="58" width="1760" x="470" y="184" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-3" parent="UcLDJrXumGjFU-abcOzM-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=23;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:23px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;新店开店活动营业额预测 · 整体架构（2026-12-30）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="1740" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-4">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f4;strokeColor=#a8a29e;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="106" width="1760" x="470" y="258" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-5" parent="UcLDJrXumGjFU-abcOzM-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;业务筛选条件：赵一鸣 / 零食很忙；稳态门店开业 ≤ 20250930；日销售额 ≥ 1000元；营业日凌晨4点至次日4点&lt;br/&gt;历史租金≥1000元，剔除33333和2222；租金分10档：1000–3000 / 3000–5000 / 5000–8000 / 8000–10000 / 10000–15000&lt;br/&gt;15000–20000 / 20000–25000 / 25000–30000 / 30000–40000 / 40000及以上（SQL标签为40000–50000）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="1736" x="12" y="5" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-6">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f3ff;strokeColor=#afa9ec;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="150" width="1760" x="470" y="380" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-7" parent="UcLDJrXumGjFU-abcOzM-6" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:19px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;输入数据层&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="1748" x="6" y="3" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-8">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0f7ff;strokeColor=#85b7eb;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="952" width="1760" x="470" y="574" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-9" parent="UcLDJrXumGjFU-abcOzM-8" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=20;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:20px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;核心计算逻辑&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="190" x="45" y="3" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-10">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#378add;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="602" width="760" x="500" y="616" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-11" parent="UcLDJrXumGjFU-abcOzM-10" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:19px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;稳态日商（PSD）计算 · 历史去季节化&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="748" x="6" y="3" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-12">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#378add;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="602" width="760" x="1440" y="616" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-13" parent="UcLDJrXumGjFU-abcOzM-12" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:19px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;活动爆店系数计算 · 历史去季节化&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="748" x="6" y="3" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-14">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#5dcaa5;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="418" width="1760" x="470" y="1562" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-15" parent="UcLDJrXumGjFU-abcOzM-14" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:19px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;预测结果输出层&lt;/div&gt;" vertex="1">
+          <mxGeometry height="36" width="1748" x="6" y="3" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-16">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-78" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-82">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1526" y="1542" />
+                <mxPoint x="1630" y="1542" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-17">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-82" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-84">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1630" y="1724" />
+                <mxPoint x="1505" y="1724" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-18">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-52" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-12">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1785" y="548" />
+                <mxPoint x="1972" y="548" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-19">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-60" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-62">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-20">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-72" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-76">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-21">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-4" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.03;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-8">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="460" y="311" />
+                <mxPoint x="460" y="602" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-22">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-56" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-58">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-23">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-54" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-78">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="2075" y="566" />
+                <mxPoint x="2214" y="566" />
+                <mxPoint x="2214" y="1451" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-24">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-74" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-78">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="880" y="1378" />
+                <mxPoint x="1086" y="1378" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-25">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-64" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-74">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-26">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-46" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.35;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-12">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="915" y="560" />
+                <mxPoint x="1706" y="560" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-27">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-80" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-84">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1070" y="1724" />
+                <mxPoint x="1195" y="1724" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-28">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-62" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-64">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-29">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-78" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.3;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-80">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1174" y="1542" />
+                <mxPoint x="1070" y="1542" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-30">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-48" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-74">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1205" y="568" />
+                <mxPoint x="486" y="568" />
+                <mxPoint x="486" y="1304" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-31">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-46" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-10">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="915" y="554" />
+                <mxPoint x="956" y="554" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-32">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-76" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-78">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1820" y="1378" />
+                <mxPoint x="1614" y="1378" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-33">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-66" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-68">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-34">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-44" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-10">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="625" y="546" />
+                <mxPoint x="690" y="546" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-35">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-58" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-60">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-36">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-68" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-70">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-37">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-44" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.15;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-12">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="625" y="536" />
+                <mxPoint x="1554" y="536" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-38">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-84" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-86">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-39">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-70" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-72">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-40">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-50" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#7A59BB;rounded=0;html=1;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=6 4;" target="UcLDJrXumGjFU-abcOzM-58">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1457.5" y="540" />
+                <mxPoint x="1282" y="540" />
+                <mxPoint x="1282" y="822" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-41">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-50" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#7A59BB;rounded=0;html=1;exitX=0.65;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;dashPattern=6 4;" target="UcLDJrXumGjFU-abcOzM-68">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1532.5" y="544" />
+                <mxPoint x="1416" y="544" />
+                <mxPoint x="1416" y="840" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-42">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-50" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#7A59BB;rounded=0;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;dashPattern=6 4;" target="UcLDJrXumGjFU-abcOzM-78">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1495" y="564" />
+                <mxPoint x="1372" y="564" />
+                <mxPoint x="1372" y="1380" />
+                <mxPoint x="1350" y="1380" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-43">
+          <mxCell edge="1" parent="1" source="UcLDJrXumGjFU-abcOzM-60" style="edgeStyle=none;startArrow=none;endArrow=block;endFill=1;endSize=6;strokeWidth=1.7;strokeColor=#536577;rounded=0;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="UcLDJrXumGjFU-abcOzM-76">
+            <mxGeometry relative="1" as="geometry">
+              <Array as="points">
+                <mxPoint x="1330" y="956" />
+                <mxPoint x="1330" y="1304" />
+              </Array>
+            </mxGeometry>
+          </mxCell>
+        </UserObject>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-44">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeedfe;strokeColor=#afa9ec;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="500" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-45" parent="UcLDJrXumGjFU-abcOzM-44" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;门店销售明细&lt;br/&gt;【系统】&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-46">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeedfe;strokeColor=#afa9ec;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="790" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-47" parent="UcLDJrXumGjFU-abcOzM-46" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;门店维度表&lt;br/&gt;城市、省份、门店类型&lt;br/&gt;【系统】&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-48">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#efa978;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="1080" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-49" parent="UcLDJrXumGjFU-abcOzM-48" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;全国租金数据&lt;br/&gt;有效租金分10档&lt;br/&gt;【业务提供】&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" tooltip="goc_da.ads_goc_store_sales_seasonal_factor_m_f；jan–dec转为月份行；is_available=1；只保留正值；同匹配键有不同系数时不使用；批次需核验。" id="UcLDJrXumGjFU-abcOzM-50">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#eeedfe;strokeColor=#afa9ec;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="1370" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-51" parent="UcLDJrXumGjFU-abcOzM-50" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;季节因子表（jan–dec）&lt;br/&gt;可用=1、正值、键唯一&lt;br/&gt;城市 → 省份 → 全国&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-52">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#efa978;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="1660" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-53" parent="UcLDJrXumGjFU-abcOzM-52" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;历史新店活动清单&lt;br/&gt;4–6月旧清单；7月起新清单&lt;br/&gt;【业务提供】&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" tooltip="当前SQL先按门店取最新记录，再筛选预测月及未删除；不是按门店+月份取最新。" id="UcLDJrXumGjFU-abcOzM-54">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff4e6;strokeColor=#efa978;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="92" width="250" x="1950" y="420" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-55" parent="UcLDJrXumGjFU-abcOzM-54" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;预测清单&lt;br/&gt;门店编码、租金、预测月&lt;br/&gt;最新记录→按月筛选未删除&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84" width="230" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-56">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="80" width="700" x="530" y="660" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-57" parent="UcLDJrXumGjFU-abcOzM-56" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;1. 门店日销售 → 月汇总（PSD）&lt;br/&gt;样本月份：2026-04 至 M-2；PSD = 月营业额含券 ÷ 有效营业天数&lt;/div&gt;" vertex="1">
+          <mxGeometry height="72" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-58">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="104" width="700" x="530" y="770" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-59" parent="UcLDJrXumGjFU-abcOzM-58" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;2. 保留营业天数≥自然月80%的样本&lt;br/&gt;历史月季节因子按城市 → 省份 → 全国匹配&lt;br/&gt;去季节化PSD = 实际PSD ÷ 历史月因子&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-60">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="104" width="700" x="530" y="904" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-61" parent="UcLDJrXumGjFU-abcOzM-60" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;3. 分别计算含租金档/店型和不分组稳态PSD&lt;br/&gt;城市各月均值 → 省份城市均值 → 全国省份均值&lt;br/&gt;省份不分组口径采用不分组城市PSD&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-62">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="68" width="700" x="530" y="1038" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-63" parent="UcLDJrXumGjFU-abcOzM-62" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;4. 含分组城市稳态样本须≥4家（SQL：&amp;gt;3）&lt;br/&gt;样本不足时向省份、全国回退&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-64">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="62" width="700" x="530" y="1136" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-65" parent="UcLDJrXumGjFU-abcOzM-64" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;5. 按租金档及乡镇/其他匹配稳态PSD&lt;br/&gt;城市 → 省份 → 全国同档 → 全国不分组&lt;/div&gt;" vertex="1">
+          <mxGeometry height="54" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-66">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="90" width="700" x="1470" y="660" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-67" parent="UcLDJrXumGjFU-abcOzM-66" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;1. 筛选历史新店活动记录&lt;br/&gt;旧清单：2026-04 至 06，开业后0–60天&lt;br/&gt;新清单：2026-07 至 M-2，按门店取最新记录&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" tooltip="当前SQL使用 HAVING COUNT(b.business_day)=2，尚未校验不同日期数及两日期均有季节因子。" id="UcLDJrXumGjFU-abcOzM-68">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="116" width="700" x="1470" y="782" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-69" parent="UcLDJrXumGjFU-abcOzM-68" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;2. 按实际营业日匹配当月季节因子（跨月分别处理）&lt;br/&gt;保留营业记录数=2的样本&lt;br/&gt;活动PSD = Σ(日销售额 ÷ 当月因子) ÷ 2&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-70">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="104" width="700" x="1470" y="930" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-71" parent="UcLDJrXumGjFU-abcOzM-70" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;3. 去季节化活动PSD逐级汇总&lt;br/&gt;城市门店均值 → 省份城市均值 → 全国省份均值&lt;br/&gt;排除调整后活动PSD为空的记录&lt;/div&gt;" vertex="1">
+          <mxGeometry height="96" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" tooltip="当前SQL分子、分母分别执行COALESCE，尚未改为同层级系数兜底。" id="UcLDJrXumGjFU-abcOzM-72">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="132" width="700" x="1470" y="1066" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-73" parent="UcLDJrXumGjFU-abcOzM-72" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;4. 分别匹配活动PSD及不分组稳态PSD&lt;br/&gt;两者各自按城市 → 省份 → 全国优先级兜底&lt;br/&gt;当前SQL允许跨层级取值&lt;/div&gt;" vertex="1">
+          <mxGeometry height="124" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-74">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="108" width="700" x="530" y="1250" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-75" parent="UcLDJrXumGjFU-abcOzM-74" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;租金系数（rent_coe）&lt;br/&gt;去季节化分组稳态PSD ÷（同档平均月租 ÷ 30）&lt;br/&gt;导入正租金优先，否则系统；租金&amp;lt;1000元取同档平均租金&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-76">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f1fb;strokeColor=#85b7eb;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="108" width="700" x="1470" y="1250" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-77" parent="UcLDJrXumGjFU-abcOzM-76" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;活动系数（activity_coe）&lt;br/&gt;去季节化活动PSD ÷ 不分组去季节化稳态PSD&lt;br/&gt;含档稳态及不分组稳态均取全国时，上限为M-2活动系数中位数&lt;/div&gt;" vertex="1">
+          <mxGeometry height="100" width="680" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-78">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b5d4f4;strokeColor=#378add;strokeWidth=2;gradientColor=none;" vertex="1">
+            <mxGeometry height="102" width="880" x="910" y="1400" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-79" parent="UcLDJrXumGjFU-abcOzM-78" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=19;fontColor=#212930;fontStyle=1;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:19px;line-height:1.25;color:#212930;font-weight:bold;&quot;&gt;预测目标公式&lt;br/&gt;新店目标 = 月租 ÷ 30 × 租金系数 × 调整后活动系数 × 2&lt;br/&gt;× 目标月份季节因子（城市 → 省份 → 全国）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="94" width="860" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-80">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5ee;strokeColor=#5dcaa5;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="88" width="480" x="830" y="1610" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-81" parent="UcLDJrXumGjFU-abcOzM-80" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;作业1：本月预测&lt;br/&gt;cur_month_forecast_d_f（日表）&lt;br/&gt;保持原21列；实际销售额保留原值&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="460" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-82">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1f5ee;strokeColor=#5dcaa5;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="88" width="480" x="1390" y="1610" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-83" parent="UcLDJrXumGjFU-abcOzM-82" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=16;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:16px;line-height:1.25;color:#212930;&quot;&gt;作业2：次月预测&lt;br/&gt;next_month_forecast_d_f（日表）&lt;br/&gt;待按本月最新口径同步核验&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="460" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-84">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9fe1cb;strokeColor=#1d9e75;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="72" width="620" x="1040" y="1750" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-85" parent="UcLDJrXumGjFU-abcOzM-84" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;作业3：月度合并&lt;br/&gt;month_forecast_d_f&lt;/div&gt;" vertex="1">
+          <mxGeometry height="64" width="600" x="10" y="4" as="geometry" />
+        </mxCell>
+        <UserObject label="" tags="Background" id="UcLDJrXumGjFU-abcOzM-86">
+          <mxCell parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9fe1cb;strokeColor=#1d9e75;strokeWidth=1.5;gradientColor=none;" vertex="1">
+            <mxGeometry height="88" width="620" x="1040" y="1870" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UcLDJrXumGjFU-abcOzM-87" parent="UcLDJrXumGjFU-abcOzM-86" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;fontColor=#212930;fontStyle=0;spacing=2;overflow=hidden;" value="&lt;div style=&quot;font-size:17px;line-height:1.25;color:#212930;&quot;&gt;作业4：月度发布表&lt;br/&gt;month_forecast_m_f&lt;br/&gt;已确认月份 + 待确认月份（标记“待确认”）&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="600" x="10" y="4" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
